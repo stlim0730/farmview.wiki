@@ -1,0 +1,19 @@
+# Upcoming Potential Projects.  Comment on your interest here!
+
+## Notes from Development Meeting 08/11/2016
+
+5 potential long term development projects starting Fall 2016:
+
+1.  New PARCEL DATA ->  Adding a counties data into existing framework [BIG]
+	1a) Land Listing web scraper + integration with farmlink (MLS), From individual realtors … finally Farmlink’s existing database, (SURVEY DATA CATEGORY)
+—>  Integrate GIF lab knowledge of spatial python libraries
+
+2.  In - App Data Entry -> [BIG] crowdsourcing for land owners and farmers … 
+move from visualization tool to data entry application “NOT CURRENTLY CROwDSOURCING” —stlim 2016 -> strengthen incentives to submit data .. by providing analytics regarding landowner - tenant interactions.
+
+
+3. QUERY UI task:  configurable query ..  Reports, Subsets of database are tabulated and visualized [NOT BIG] Taek will do it.
+
+4.  Long term maintenance  :Reproduce-ability : the farmview package : Decentralized package …[BIG]
+
+5.  Map isn’t translated into spanish … or mapbook …  
