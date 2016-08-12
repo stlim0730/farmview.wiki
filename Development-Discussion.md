@@ -2,7 +2,7 @@
 
 ## Notes from Development Meeting 08/11/2016
 
-5 potential long term development projects starting Fall 2016:
+**5 potential long term development projects starting Fall 2016**:
 
 1.  New PARCEL DATA ->  Adding a counties data into existing framework [BIG]
 	1a) Land Listing web scraper + integration with farmlink (MLS), From individual realtors … finally Farmlink’s existing database, (SURVEY DATA CATEGORY)
