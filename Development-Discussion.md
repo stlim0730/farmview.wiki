@@ -21,15 +21,16 @@ move from visualization tool to data entry application “NOT CURRENTLY CROwDSOU
 5.  Map isn’t translated into spanish … or mapbook …  
 
   
-### Other Development Objectives
+## Other Development Objectives
 
-I would like to test the deployment of Farmview with a unique survey and Carto vizjson link.  This would essentially test how deploy the same django infrastructure for a new set of survey questions and baseline spatial layers.  This clone would have its own blog and mapbook.  About, conatc, and home page would need to be changed.. but are static files.
+### True Farmview Fork
+I would like to test the deployment of Farmview with a unique survey and Carto vizjson link.  This would essentially test how deploy the same django infrastructure for a new set of survey questions and baseline spatial layers.  This clone would have its own blog and mapbook.  About, contact, and home page would need to be changed.. but are static files.
 
 What are difficulties that I am not thinking of? I was thinking I could launch an FMP in Turkey .. or elsewhere.  
 
 
 
-
+### Farmland Investment Monitoring Project (FIMP)
 Who are the real owners behind the LLC's and LP's?  A database of known company profiles and their owenrs could be linked with the ownership data.
 
 
