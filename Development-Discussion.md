@@ -9,6 +9,7 @@
 	1a) Land Listing web scraper + integration with Farmlink (MLS), From individual realtors … finally Farmlink’s existing database, (SURVEY DATA CATEGORY)
 —>  Integrate GIF lab knowledge of spatial python libraries
 ->  The two priority counties to add are Sonoma County and Yolo County
+__> Ideal format of post processed parcel data.  The common form.  
 
 2.  In - App Data Entry -> [BIG] crowdsourcing for land owners and farmers … 
 move from visualization tool to data entry application “NOT CURRENTLY CROwDSOURCING” —stlim 2016 -> strengthen incentives to submit data .. by providing analytics regarding landowner - tenant interactions.
@@ -18,7 +19,8 @@ move from visualization tool to data entry application “NOT CURRENTLY CROwDSOU
 
 4.  Long term maintenance  :Reproduce-ability : the farmview package : Decentralized package …[BIG]
 
-5.  Map isn’t translated into spanish … or mapbook …  
+5.  Map isn’t translated into spanish … or mapbook … 
+    For Mapbook -> django inputs  
 
   
 ## Other Development Objectives
@@ -32,6 +34,8 @@ What are difficulties that I am not thinking of? I was thinking I could launch a
 
 ### Farmland Investment Monitoring Project (FIMP)
 Who are the real owners behind the LLC's and LP's?  A database of known company profiles and their owenrs could be linked with the ownership data.
+
+
 
 
 
